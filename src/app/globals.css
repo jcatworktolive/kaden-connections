@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { @apply bg-navy text-white antialiased; }
+a { @apply underline underline-offset-4 decoration-sand hover:decoration-glow; }
